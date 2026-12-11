@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 .claude/skills/ig-human/detect.py *)",
+      "Bash(python3 .claude/skills/ig-caption/caption.py *)",
+      "Bash(python3 .claude/skills/ig-reel/hookscore.py *)",
+      "Bash(python3 .claude/skills/ig-reel/beats.py *)"
+    ]
+  }
+}
